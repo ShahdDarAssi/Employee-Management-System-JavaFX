@@ -1,0 +1,2 @@
+HourlyEmployee, shahd, assd, 01/08/2000, zz, zz, zz, 056145263, dd@dd.ff, zz, dd, Mastre, 1, 2.5,TT.png
+HourlyEmployee, hadeel, assi, 01/08/2000, street, city, country, 056142563, ss@dd.rr, country, aa, Mastre, 1, 2.5,C:\Users\hp\OneDrive\Pictures\Screenshots 1\Screenshot 2025-01-12 010854.png
